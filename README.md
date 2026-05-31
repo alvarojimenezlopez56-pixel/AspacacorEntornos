@@ -93,3 +93,33 @@ Una vez que el proyecto esté corriendo:
   * **JDBC URL**: `jdbc:h2:mem:aspacacorbd`
   * **User Name**: `sa`
   * **Password**: `password`
+
+---
+
+## 🧪 Pruebas y Verificación
+
+El proyecto incluye una suite de pruebas automatizadas implementada con **JUnit 5** y **Mockito** para asegurar la calidad del software y validar la lógica de negocio.
+
+### Qué se ha probado:
+1. **Pruebas Unitarias (`InscripcionServiceTest.java`)**:
+   * **Inscripción Exitosa**: Verifica que un socio se inscriba correctamente en una actividad cuando cumple todos los requisitos.
+   * **Error por Aforo Completo**: Valida que el sistema impida inscripciones si la actividad ha alcanzado su límite de plazas.
+   * **Error por Registro Duplicado**: Valida que un socio no pueda inscribirse dos veces en la misma actividad.
+2. **Pruebas de Integración (`InscripcionControllerIntegrationTest.java`)**:
+   * **Flujo Completo (Controller -> Service -> DB)**: Realiza una petición POST real simulada a `/api/inscripciones` tras persistir un socio y una actividad de prueba en H2, verificando tanto la respuesta JSON como la existencia física del registro en la base de datos de pruebas H2.
+
+### Cómo ejecutar las pruebas:
+Para ejecutar todas las pruebas automatizadas del sistema, abre una terminal en la raíz del proyecto y ejecuta:
+
+* **En Windows (PowerShell):**
+  ```powershell
+  .\mvnw clean test
+  ```
+* **En Windows (CMD):**
+  ```cmd
+  mvnw clean test
+  ```
+* **En macOS/Linux:**
+  ```bash
+  ./mvnw clean test
+  ```

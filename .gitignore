@@ -37,3 +37,11 @@ DOCUMENTO_EXPLICATIVO.html
 DOCUMENTO_EXPLICATIVO.pdf
 generate_html.js
 
+# Extra documentation files to omit from repo
+DOCUMENTO_EXPLICATIVO.md
+diagrama_er.png
+GUIA_VIDEO_DEMO.md
+MEMORIA_PRUEBAS.html
+MEMORIA_PRUEBAS.md
+MEMORIA_PRUEBAS.pdf
+generate_memoria_pdf.js
